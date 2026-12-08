@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web.studiouz — Zamonaviy Saytlar va IT Xizmatlar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        /* Navbar (Menyu) */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            padding: 15px 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e293b;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        .logo span {
+            color: #fff;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #38bdf8;
+        }
+        /* Bosh ekran (Hero) */
+        .hero {
+            padding: 130px 5% 80px;
+            text-align: center;
+            background: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%);
+        }
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        .hero h1 span {
+            color: #38bdf8;
+        }
+        .hero p {
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: 17px;
+        }
+        .btn {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #0284c7;
+            color: #fff;
+        }
+        /* Umumiy bo'limlar */
+        section {
+            padding: 70px 5%;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 40px;
+            color: #fff;
+        }
+        .section-title span {
+            color: #38bdf8;
+        }
+        /* Kartochkalar tizimi */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            color: #38bdf8;
+            font-size: 20px;
+        }
+        .card p {
+            color: #cbd5e1;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+            margin: 15px 0;
+        }
+        .card ul {
+            list-style: none;
+            margin-bottom: 20px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+        .card ul li {
+            margin-bottom: 8px;
+        }
+        .card ul li::before {
+            content: "✓ ";
+            color: #38bdf8;
+            font-weight: bold;
+        }
+        /* Ish tartibi */
+        .step-num {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            width: 32px;
+            height: 32px;
+            text-align: center;
+            line-height: 32px;
+            border-radius: 50%;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        /* Aloqa */
+        .contact-box {
+            background: #1e293b;
+            padding: 40px 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #38bdf8;
+        }
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 14px;
+            border-top: 1px solid #1e293b;
+        }
+        /* Mobil telefonlar uchun moslashuv */
+        @media (max-width: 768px) {
+            nav {
+                display: none; /* Telefonda menyu ixcham turishi uchun */
+            }
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. MENYU (HEADER) -->
+    <header>
+        <a href="#" class="logo">web.<span>studiouz</span></a>
+        <nav>
+            <a href="#xizmatlar">Xizmatlar</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#narxlar">Narxlar</a>
+            <a href="#tartib">Ish tartibi</a>
+            <a href="#aloqa">Aloqa</a>
+        </nav>
+        <a href="https://t.me/web_studiouz" target="_blank" class="btn" style="padding: 8px 16px; font-size: 14px;">Buyurtma</a>
+    </header>
+
+    <!-- BOSH QISM -->
+    <div class="hero">
+        <h1>Biznesingiz uchun <span>hamyonbop</span> va tezkor saytlar</h1>
+        <p>Instagram sahifangizni professional darajaga olib chiqing. Mijozlarni jalb qiluvchi zamonaviy saytlar va Telegram botlarni qisqa muddatda tayyorlab beramiz.</p>
+        <a href="#narxlar" class="btn">Narxlarni ko‘rish</a>
+    </div>
+
+    <!-- 2. XIZMATLAR -->
+    <section id="xizmatlar">
+        <h2 class="section-title">Bizning <span>Xizmatlar</span></h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Landing Page</h3>
+                <p>Reklama va Instagram trafikni mijozga aylantirish uchun eng samarali bir sahifali saytlar.</p>
+            </div>
+            <div class="card">
+                <h3>Katalog / Do‘kon</h3>
+                <p>Mahsulotlaringizni qulay ko‘rsatish va Telegram orqali buyurtma qabul qilish tizimi.</p>
+            </div>
+            <div class="card">
+                <h3>Telegram Bot</h3>
+                <p>Mijozlar bilan avtomatik ishlash, menyu va buyurtmalarni qabul qiluvchi aqlli botlar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. PORTFOLIO -->
+    <section id="portfolio">
+        <h2 class="section-title">Oxirgi <span>Ishlarimiz</span></h2>
+        <div class="grid">
+            <div class="card">
+                <h3>O‘quv markazi sayti</h3>
+                <p>Kurslarga ro‘yxatdan o‘tish va natijalar bo‘limiga ega tezkor Landing Page.</p>
+                <a href="https://instagram.com/web.studiouz" target="_blank" style="color: #38bdf8; text-decoration: none; font-size: 14px;">Batafsil Instagramda →</a>
+            </div>
+            <div class="card">
+                <h3>Kiyim-kechak do‘koni</h3>
+                <p>Mobil qurilmalarga 100% moslashgan zamonaviy onlayn katalog.</p>
+                <a href="https://instagram.com/web.studiouz" target="_blank" style="color: #38bdf8; text-decoration: none; font-size: 14px;">Batafsil Instagramda →</a>
+            </div>
+            <div class="card">
+                <h3>Avto-xizmatlar sahifasi</h3>
+                <p>Mijozlar bir tugma bilan usta bilan bog‘lanishi uchun yaratilgan vizitka-sayt.</p>
+                <a href="https://instagram.com/web.studiouz" target="_blank" style="color: #38bdf8; text-decoration: none; font-size: 14px;">Batafsil Instagramda →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. NARXLAR / TARIFLAR -->
+    <section id="narxlar">
+        <h2 class="section-title">Hamyonbop <span>Tariflar</span></h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Start (Vizitka)</h3>
+                <div class="price">300 000 so‘m</div>
+                <ul>
+                    <li>1 sahifali ixcham sayt</li>
+                    <li>Telefon va kompyuterga mos</li>
+                    <li>Telegram/Instagram tugmalari</li>
+                    <li>2 kunda tayyor bo‘ladi</li>
+                </ul>
+                <a href="https://t.me/web_studiouz" target="_blank" class="btn" style="width: 100%; text-align: center;">Tanlash</a>
+            </div>
+            <div class="card" style="border-color: #38bdf8;">
+                <h3>Standart (Biznes)</h3>
+                <div class="price">600 000 so‘m</div>
+                <ul>
+                    <li>To‘liq Landing Page (5-6 bo‘lim)</li>
+                    <li>Buyurtma qoldirish formasi</li>
+                    <li>Bepul xostingga joylash</li>
+                    <li>3-4 kunda tayyor bo‘ladi</li>
+                </ul>
+                <a href="https://t.me/web_studiouz" target="_blank" class="btn" style="width: 100%; text-align: center;">Tanlash</a>
+            </div>
+            <div class="card">
+                <h3>Katalog / Do‘kon</h3>
+                <div class="price">1 000 000 so‘m</div>
+                <ul>
+                    <li>Mahsulotlar katalogi</li>
+                    <li>Savatcha va Telegramga buyurtma</li>
+                    <li>Domen ulashda yordam</li>
+                    <li>5-7 kunda tayyor bo‘ladi</li>
+                </ul>
+                <a href="https://t.me/web_studiouz" target="_blank" class="btn" style="width: 100%; text-align: center;">Tanlash</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ISH TARTIBI -->
+    <section id="tartib">
+        <h2 class="section-title">Qanday <span>Ishlaymiz?</span></h2>
+        <div class="grid">
+            <div class="card">
+                <div class="step-num">1</div>
+                <h3>Ariza qoldirasiz</h3>
+                <p>Telegram yoki Instagram orqali yozasiz, loyihangizni muhokama qilamiz.</p>
+            </div>
+            <div class="card">
+                <div class="step-num">2</div>
+                <h3>Saytni yaratamiz</h3>
+                <p>Kelishilgan muddatda sayt dizayni va kodini tayyorlab ko‘rsatamiz.</p>
+            </div>
+            <div class="card">
+                <div class="step-num">3</div>
+                <h3>Topshirish</h3>
+                <p>Saytni internetga joylaymiz va tayyor havolani qo‘lingizga topshiramiz.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ALOQA -->
+    <section id="aloqa">
+        <div class="contact-box">
+            <h2>Loyihangizni bugunoq boshlaymiz!</h2>
+            <p style="color: #94a3b8; margin-top: 10px;">Bepul maslahat olish uchun o‘zingizga qulay tarmoq orqali yozing:</p>
+            <div class="contact-links">
+                <a href="https://t.me/web_studiouz" target="_blank" class="btn">Telegramdan yozish</a>
+                <a href="https://instagram.com/web.studiouz" target="_blank" class="btn" style="background: #e1306c; color: #fff;">Instagram sahifamiz</a>
+                <a href="tel:+998901234567" class="btn" style="background: #334155; color: #fff;">+998 90 123 45 67</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 web.studiouz — Barcha huquqlar himoyalangan.
+    </footer>
+
+</body>
+</html>
